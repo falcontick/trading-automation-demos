@@ -1,0 +1,6 @@
+.venv/
+.env
+data/
+KILL_SWITCH
+__pycache__/
+*.pyc
