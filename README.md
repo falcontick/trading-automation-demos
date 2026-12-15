@@ -6,6 +6,8 @@ only**: none of this code can trade real money.
 
 ▶ **Video walkthrough (3 min):** [Stop Placing Your Chart Signals by Hand — Let the Bot Do It](https://youtu.be/IY2UB7lCMGY)
 
+🛠 **Want this built for your own strategy?** Hire FalconTick on Fiverr: [TradingView → Binance / Bybit / OKX bot](https://fiverr.com/s/xrE6awa) · [IBKR / Schwab / Alpaca API bot](https://fiverr.com/s/bkegxVq)
+
 | Folder | What it shows |
 |---|---|
 | [`demo1-tv-webhook-bot`](demo1-tv-webhook-bot) | TradingView alert → crypto exchange **testnet** order (via ccxt), with safety checks, a trade journal, a status page and optional Telegram messages |
