@@ -6,6 +6,8 @@ only**: none of this code can trade real money.
 
 ▶ **Video walkthrough (3 min):** [Stop Placing Your Chart Signals by Hand — Let the Bot Do It](https://youtu.be/IY2UB7lCMGY)
 
+🤖 **Want a ready-to-run version?** [FalconTick Webhook Bot Pro](https://falcontick.gumroad.com/l/webhook-bot-pro) ($39): TradingView alerts → Binance, Bybit or OKX, with paper/testnet/live modes, daily loss stop, kill switch and Telegram control.
+
 🛠 **Want this built for your own strategy?** Hire FalconTick on Fiverr: [TradingView → Binance / Bybit / OKX bot](https://fiverr.com/s/xrE6awa) · [IBKR / Schwab / Alpaca API bot](https://fiverr.com/s/bkegxVq)
 
 | Folder | What it shows |
